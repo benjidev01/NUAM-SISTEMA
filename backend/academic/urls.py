@@ -1,0 +1,25 @@
+from django.urls import include, path
+from rest_framework.routers import DefaultRouter
+
+from .views import (
+    CalificacionLocalViewSet,
+    CsrfView,
+    CurrentUserView,
+    ImportacionCSVViewSet,
+    LoginView,
+    LogAuditoriaViewSet,
+    LogoutView,
+)
+
+router = DefaultRouter()
+router.register("calificaciones", CalificacionLocalViewSet, basename="calificacion")
+router.register("importaciones", ImportacionCSVViewSet, basename="importacion")
+router.register("auditoria", LogAuditoriaViewSet, basename="auditoria")
+
+urlpatterns = [
+    path("auth/csrf/", CsrfView.as_view(), name="csrf"),
+    path("auth/login/", LoginView.as_view(), name="login"),
+    path("auth/logout/", LogoutView.as_view(), name="logout"),
+    path("auth/me/", CurrentUserView.as_view(), name="current-user"),
+    path("", include(router.urls)),
+]

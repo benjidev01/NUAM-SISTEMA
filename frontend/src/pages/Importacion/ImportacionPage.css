@@ -1,0 +1,134 @@
+.csv-file-label {
+  display: block;
+  margin: 20px auto 8px;
+  color: #315b8d;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.upload .csv-file-label + input[type='file'] {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto 12px;
+}
+
+.csv-message {
+  margin: 16px auto 0;
+  padding: 10px 12px;
+  border-radius: 7px;
+  max-width: 760px;
+}
+
+.csv-message-status {
+  background: #edf5ff;
+  color: #315b8d;
+}
+
+.csv-message-success {
+  background: #e5f6ed;
+  color: #258357;
+}
+
+.csv-message-error {
+  background: #fff0ef;
+  color: #a53d35;
+}
+
+.csv-selected-file {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  color: #526078;
+  font-size: 12px;
+}
+
+.csv-remove-button {
+  border: 1px solid #dfe5ed;
+  border-radius: 7px;
+  padding: 8px 11px;
+  background: #fff;
+  color: #315b8d;
+  font: 600 11px 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+.csv-remove-button:hover {
+  background: #f4f7fb;
+}
+
+.upload input:focus-visible,
+.csv-remove-button:focus-visible {
+  outline: 2px solid #79a9e7;
+  outline-offset: 3px;
+}
+
+.csv-preview {
+  margin-top: 20px;
+  padding: 18px;
+  border: 1px solid #e8ecf2;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.csv-preview h3 {
+  margin: 0 0 8px;
+  font: 700 15px Manrope, sans-serif;
+}
+
+.csv-preview-note,
+.csv-row-count,
+.csv-no-rows,
+.csv-local-warning {
+  color: #68768d;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.csv-row-count strong {
+  color: #24344e;
+}
+
+.csv-table-wrap {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+.csv-table {
+  min-width: 100%;
+}
+
+.csv-table caption {
+  padding: 0 12px 8px;
+  color: #68768d;
+  font-size: 11px;
+  text-align: left;
+}
+
+.csv-table th,
+.csv-table td {
+  max-width: 320px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.csv-extra-values {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.csv-local-warning {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: #fff4dd;
+  color: #805c16;
+}
+
+@media (max-width: 600px) {
+  .csv-preview {
+    padding: 13px;
+  }
+}
