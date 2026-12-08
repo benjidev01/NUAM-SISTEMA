@@ -1,0 +1,16 @@
+﻿PROYECTO NUAM - GRUPO RICHARD, BENJAMIN Y FABIAN
+
+EN EL PC DE RICHARD
+Haz doble clic en ABRIR PROYECTO.cmd, en la carpeta Proyecto integrado.
+El acceso comprueba PostgreSQL, aplica las migraciones pendientes e inicia el servidor y la interfaz. Luego abre http://127.0.0.1:5173/.
+Ingresa con tu cuenta del sistema. No cierres ni muevas la carpeta work.
+
+PARA COMPARTIR CON LOS COMPAÑEROS
+El ZIP contiene el codigo fuente, el informe, la guia de instalacion, la defensa de Richard, evidencias y el historial Git.
+En un computador nuevo primero hay que instalar y configurar Python, Node y PostgreSQL, crear el entorno y la base de datos e instalar las dependencias siguiendo la guia Word. Configurar backend/.env con los datos propios del equipo.
+El ZIP no incluye contraseñas, .env, instaladores, la base de datos privada ni las dependencias instaladas del PC de Richard.
+Despues de completar esa instalacion, usar ABRIR PROYECTO.cmd en la carpeta descomprimida. PostgreSQL debe estar disponible con la configuracion indicada en .env.
+
+DEFENSA PERSONAL
+Abrir MI DEFENSA - RICHARD.docx: explica el rol de Scrum Master, el aporte tecnico, como mostrarlo y preguntas para practicar.
+Las limitaciones y resultados reales de las pruebas estan en el informe y las evidencias. La meta de procesamiento de 5 segundos no se alcanzo; no presentarla como cumplida.

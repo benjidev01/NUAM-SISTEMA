@@ -1,0 +1,1 @@
+Revision local 7 diciembre 2026. Base Git 7c1a3c0 mas cambios incluidos en el codigo y patch adjunto. 53 pruebas PASS. Carga 5 segundos pendiente. Ver COMPROBACION LOCAL - LEER.txt.
