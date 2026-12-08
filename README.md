@@ -44,15 +44,6 @@ Aplicación web para consultar calificaciones tributarias oficiales y mantener l
 - **Multi-corredora**: los datos de cada corredora están aislados entre sí.
 - **Roles**: operador y administrador (lectura/escritura sobre su corredora) y auditor (solo lectura).
 
-## Capturas
-
-**Panel general**
-
-![Panel general de NUAM](docs/screenshots/panel-general.png)
-
-**Nueva calificación — paso 1 de 3: datos del evento**
-
-![Formulario de nueva calificación](docs/screenshots/nueva-calificacion.png)
 
 ## Arquitectura
 
@@ -63,12 +54,6 @@ Aplicación web para consultar calificaciones tributarias oficiales y mantener l
 | Base de datos | PostgreSQL 17 (nativo o Docker) |
 | Autenticación | Sesiones Django + CSRF, cookies HttpOnly |
 
-<p align="center">
-  <img src="docs/diagrams/componentes.png" alt="Diagrama de componentes" width="48%">
-  <img src="docs/diagrams/despliegue.png" alt="Diagrama de despliegue" width="48%">
-</p>
-
-Más diagramas en [`docs/diagrams/`](docs/diagrams/): modelo de datos, proceso y escenarios.
 
 ## Estructura del repositorio
 
@@ -112,7 +97,7 @@ Los comandos son para PowerShell en Windows. Hay una guía más detallada en [`G
 ### 1. Clonar y preparar el backend
 
 ```powershell
-git clone <url-del-repositorio>
+git clone https://github.com/benjidev01/NUAM-SISTEMA
 cd NUAM-SISTEMA/backend
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock.txt
@@ -268,4 +253,3 @@ Proyecto Integrado — INACAP
 - **Benjamín Fuentes** — interfaz de usuario
 - **Richard López** — entorno, integración, backend y pruebas
 - **Fabián Arias** — requisitos y criterios de aceptación
-
