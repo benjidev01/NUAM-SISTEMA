@@ -1,4 +1,6 @@
-# Modelo de datos NUAM - pendiente de validación
+# Modelo anterior — referencia histórica
+
+La implementación actual y las correcciones del docente están en [MODELO_DATOS.md](MODELO_DATOS.md). La lista siguiente corresponde a la preparación anterior y no debe confundirse con el esquema implementado.
 
 Entidades descritas en el informe anterior:
 - Corredor

@@ -1,0 +1,93 @@
+Creating test database for alias 'default' ('test_nuam_eva3')...
+Found 52 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: rest_framework
+  Apply all migrations: auth, contenttypes, core, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying core.0001_initial... OK
+  Applying core.0002_database_guards... OK
+  Applying core.0003_complete_detail_guard... OK
+  Applying core.0004_qualification_description_qualification_dividend_and_more... OK
+  Applying core.0005_qualification_source... OK
+  Applying core.0006_hdu_fields_and_markets... OK
+  Applying core.0007_instrument_domain... OK
+  Applying core.0008_batch_detail_checks... OK
+  Applying core.0009_set_integrity_checks... OK
+  Applying core.0010_remove_duplicate_detail_index... OK
+  Applying sessions.0001_initial...test_all_beta_roles_cannot_access_alfa (core.tests.ApiTests.test_all_beta_roles_cannot_access_alfa) ... ok
+test_audit_failure_rolls_back_entire_create (core.tests.ApiTests.test_audit_failure_rolls_back_entire_create) ... ok
+test_audit_update_blocked_in_database (core.tests.ApiTests.test_audit_update_blocked_in_database) ... ok
+test_auditor_read_only (core.tests.ApiTests.test_auditor_read_only) ... ok
+test_bad_csv_formats_and_limits (core.tests.ApiTests.test_bad_csv_formats_and_limits) ... ok
+test_bad_factor_adjustment_rejected_without_write (core.tests.ApiTests.test_bad_factor_adjustment_rejected_without_write) ... ok
+test_batch_audit_copy_preserves_csv_special_characters (core.tests.ApiTests.test_batch_audit_copy_preserves_csv_special_characters) ... ok
+test_batch_audit_failure_rolls_back_all_rows_and_confirmation (core.tests.ApiTests.test_batch_audit_failure_rolls_back_all_rows_and_confirmation) ... ok
+test_batch_sql_queries_do_not_grow_per_record (core.tests.ApiTests.test_batch_sql_queries_do_not_grow_per_record) ... ok
+test_batch_update_preserves_record_id_and_complete_before_after (core.tests.ApiTests.test_batch_update_preserves_record_id_and_complete_before_after) ... ok
+test_confirm_rollback_on_late_conflict (core.tests.ApiTests.test_confirm_rollback_on_late_conflict) ... ok
+test_csv_complete_preview_includes_computed_factors_and_hdu_fields (core.tests.ApiTests.test_csv_complete_preview_includes_computed_factors_and_hdu_fields) ... ok
+test_csv_duplicate_within_file (core.tests.ApiTests.test_csv_duplicate_within_file) ... ok
+test_csv_preview_confirm_and_repeat_without_duplicates (core.tests.ApiTests.test_csv_preview_confirm_and_repeat_without_duplicates) ... ok
+test_csv_row_errors_block_whole_batch (core.tests.ApiTests.test_csv_row_errors_block_whole_batch) ... ok
+test_csv_scope_other_broker_cannot_download_or_confirm (core.tests.ApiTests.test_csv_scope_other_broker_cannot_download_or_confirm) ... ok
+test_database_detail_guard_rechecks_after_constraints_were_forced (core.tests.ApiTests.test_database_detail_guard_rechecks_after_constraints_were_forced) ... ok
+test_database_detail_guard_still_rejects_missing_row_and_factor_sum (core.tests.ApiTests.test_database_detail_guard_still_rejects_missing_row_and_factor_sum) ... ok
+test_denied_access_returns_403_and_logs_security_event (core.tests.ApiTests.test_denied_access_returns_403_and_logs_security_event) ... ok
+test_duplicate_manual_is_409 (core.tests.ApiTests.test_duplicate_manual_is_409) ... ok
+test_edit_recalculates_and_audits_before_after (core.tests.ApiTests.test_edit_recalculates_and_audits_before_after) ... ok
+test_event_key_cannot_change_on_edit (core.tests.ApiTests.test_event_key_cannot_change_on_edit) ... ok
+test_filters_and_pagination (core.tests.ApiTests.test_filters_and_pagination) ... ok
+test_hdu_event_fields_persist_edit_and_audit (core.tests.ApiTests.test_hdu_event_fields_persist_edit_and_audit) ... ok
+test_invalid_filter_values_rejected (core.tests.ApiTests.test_invalid_filter_values_rejected) ... ok
+test_invalid_hdu_fields_rejected (core.tests.ApiTests.test_invalid_hdu_fields_rejected) ... ok
+test_login_csrf_and_logout (core.tests.ApiTests.test_login_csrf_and_logout) ... ok
+test_login_rate_limit (core.tests.ApiTests.test_login_rate_limit) ... ok
+test_manual_factor_adjustment_keeps_original_amounts (core.tests.ApiTests.test_manual_factor_adjustment_keeps_original_amounts) ... ok
+test_market_types_and_country_rejected (core.tests.ApiTests.test_market_types_and_country_rejected) ... ok
+test_official_override_and_delete_restores (core.tests.ApiTests.test_official_override_and_delete_restores) ... ok
+test_original_teacher_files_report_row_errors_and_never_partially_save (core.tests.ApiTests.test_original_teacher_files_report_row_errors_and_never_partially_save) ... ok
+test_persist_and_requery (core.tests.ApiTests.test_persist_and_requery) ... ok
+test_preview_detects_instrument_market_conflict_before_confirm (core.tests.ApiTests.test_preview_detects_instrument_market_conflict_before_confirm) ... ok
+test_required_event_metadata (core.tests.ApiTests.test_required_event_metadata) ... ok
+test_sequence_boundaries (core.tests.ApiTests.test_sequence_boundaries) ... ok
+test_teacher_csv_adapter_preserves_decimals_and_calculation (core.tests.ApiTests.test_teacher_csv_adapter_preserves_decimals_and_calculation) ... ok
+test_tenant_in_payload_rejected (core.tests.ApiTests.test_tenant_in_payload_rejected) ... ok
+test_unauthenticated_every_private_endpoint (core.tests.ApiTests.test_unauthenticated_every_private_endpoint) ... ok
+test_unexpected_error_returns_safe_message (core.tests.ApiTests.test_unexpected_error_returns_safe_message) ... ok
+test_unique_constraint_even_without_api (core.tests.ApiTests.test_unique_constraint_even_without_api) ... ok
+test_cached_calculation_does_not_share_mutable_results (core.tests.DomainTests.test_cached_calculation_does_not_share_mutable_results) ... ok
+test_credit_factor_also_cannot_exceed_one (core.tests.DomainTests.test_credit_factor_also_cannot_exceed_one) ... ok
+test_exact_30_columns (core.tests.DomainTests.test_exact_30_columns) ... ok
+test_half_up_overflow_is_rejected_not_tolerated (core.tests.DomainTests.test_half_up_overflow_is_rejected_not_tolerated) ... ok
+test_hdu_example_all_30_columns (core.tests.DomainTests.test_hdu_example_all_30_columns) ... ok
+test_official_catalog_contains_all_columns (core.tests.DomainTests.test_official_catalog_contains_all_columns) ... ok
+test_precision_negative_nan_and_float_rejected (core.tests.DomainTests.test_precision_negative_nan_and_float_rejected) ... ok
+test_strict_factor_sum_no_tolerance (core.tests.DomainTests.test_strict_factor_sum_no_tolerance) ... ok
+test_zero_denominator (core.tests.DomainTests.test_zero_denominator) ... ok
+test_concurrent_detail_updates_cannot_commit_sum_above_one (core.tests.ConcurrencyTests.test_concurrent_detail_updates_cannot_commit_sum_above_one) ... ok
+test_simultaneous_same_key_only_one_record (core.tests.ConcurrencyTests.test_simultaneous_same_key_only_one_record) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 34.822s
+
+OK
+Destroying test database for alias 'default' ('test_nuam_eva3')...
+ OK
+System check identified no issues (0 silenced).

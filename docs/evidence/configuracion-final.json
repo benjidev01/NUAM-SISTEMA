@@ -1,0 +1,7 @@
+{
+  "connector": "binary",
+  "shared_buffers": "128MB",
+  "fsync": "on",
+  "synchronous_commit": "on",
+  "detail_foreign_keys": 1
+}

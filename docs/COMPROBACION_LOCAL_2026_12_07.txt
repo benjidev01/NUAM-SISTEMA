@@ -1,0 +1,17 @@
+COMPROBACION TECNICA LOCAL - 7 DICIEMBRE 2026
+
+El docente solicita demostracion local, confirmado por Richard.
+VALIDAR_NUAM.cmd finaliza con salida 0: 53 pruebas aprobadas en 34,052 segundos; compilacion de interfaz 2,46 segundos; modelo y migraciones sin errores.
+Se comprobo en el navegador: ingreso de alfa_operador, crear DEMO-DIC7, calcular el ejemplo del HDU, obtener 0,52277431 / 0,17400052 / 0,30322517, guardar y encontrar el registro con el buscador. Se conserva en la base local como ejemplo ficticio.
+El acceso ABRIR PROYECTO.cmd encuentra la instalacion desde la carpeta mostrada por Richard y desde otra carpeta. Arranque probado y servidor reiniciado con los cambios.
+Mejoras: reutilizacion acotada de decimales inmutables, manteniendo validacion por tipo y limites; evita repetir conversion de UUID para los 30 detalles. Se agrego una prueba de limites y entradas invalidas. No se afirma una mejora de tiempo global: los tiempos varian entre ejecuciones.
+
+RENDIMIENTO REAL
+10000 registros distintos confirmados, sin errores HTTP.
+Vista previa 6,272 segundos; ciclo completo 35,359 segundos.
+Consultas simultaneas: mediana 0,461 segundos, p95 0,984 segundos, cero errores.
+La meta de carga de 5 segundos NO se cumple. Se mantiene esa meta y el resultado no aprobado. No se han eliminado validaciones, auditoria ni restricciones para acelerar.
+El informe Word conserva la ejecucion anterior fechada y sus resultados; esta comprobacion y los archivos performance.json y pruebas-local-2026-12-07.log registran la revision posterior.
+
+FUENTE E HISTORIAL
+El codigo fuente de NUAM-SISTEMA es la copia actual. El bundle Git conserva la base 7c1a3c0; CAMBIOS_LOCAL_2026-12-07.patch contiene los cambios posteriores y no debe aplicarse de nuevo al codigo de este ZIP. No hubo push, publicacion ni envio.

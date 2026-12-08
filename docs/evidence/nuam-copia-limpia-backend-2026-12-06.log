@@ -1,0 +1,33 @@
+Operations to perform:
+  Apply all migrations: auth, contenttypes, core, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying core.0001_initial... OK
+  Applying core.0002_database_guards... OK
+  Applying core.0003_complete_detail_guard... OK
+  Applying core.0004_qualification_description_qualification_dividend_and_more... OK
+  Applying core.0005_qualification_source... OK
+  Applying core.0006_hdu_fields_and_markets... OK
+  Applying core.0007_instrument_domain... OK
+  Applying core.0008_batch_detail_checks... OK
+  Applying sessions.0001_initial... OK
+Datos ficticios disponibles. Cuentas alfa/beta: operador, admin y auditor.
+System check identified no issues (0 silenced).
+No changes detected
+Forbidden: /api/qualifications/7a5cf9f7-7057-412f-9298-5c4008de5fb3/
+Forbidden: /api/qualifications/
+COPIA LIMPIA OK: ocho migraciones nuevas, seis cuentas, login real+CSRF, crear y recuperar30detalles, auditor�a, Beta403 y auditor403.
+Base ficticia de verificaci�n conservada: nuam_zip_20261206

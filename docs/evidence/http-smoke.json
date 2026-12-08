@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "transport": "http://127.0.0.1:5173",
+  "symbol": "HTTP-816258641800",
+  "steps": [
+    {
+      "path": "session/",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "login/",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "qualifications/",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "qualifications/?q=HTTP-816258641800",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "qualifications/",
+      "method": "POST",
+      "status": 409
+    },
+    {
+      "path": "qualifications/fae52374-f215-47ee-8415-fc60b3f78549/",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "audit/",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "qualifications/fae52374-f215-47ee-8415-fc60b3f78549/delete/",
+      "method": "POST",
+      "status": 400
+    },
+    {
+      "path": "qualifications/?q=HTTP-816258641800",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "qualifications/fae52374-f215-47ee-8415-fc60b3f78549/delete/",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "qualifications/?q=HTTP-816258641800",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "logout/",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "qualifications/",
+      "method": "GET",
+      "status": 403
+    }
+  ],
+  "scope": "Real HTTP proxy/API/database; not a browser interaction test."
+}

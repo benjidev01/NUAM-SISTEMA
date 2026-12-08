@@ -1,0 +1,4 @@
+instrument,market,year,sequence,payment_date,dividend,historical_value,description,isfut,update_factor,mode,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36,c37
+DEMO-0,Acciones,2026,10101,2026-11-30,1,100,Dividendo de prueba,false,0,amounts,192770580,64161878,0,111812860,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DEMO-1,Acciones,2026,10102,2026-11-30,1,100,Dividendo de prueba,false,0,amounts,192770580,64161878,0,111812860,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DEMO-2,Acciones,2026,10103,2026-11-30,1,100,Dividendo de prueba,false,0,amounts,192770580,64161878,0,111812860,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

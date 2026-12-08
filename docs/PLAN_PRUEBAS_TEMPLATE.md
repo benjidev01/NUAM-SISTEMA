@@ -1,4 +1,6 @@
-# Plan de pruebas NUAM
+# Plantilla anterior — referencia histórica
+
+El protocolo actualizado, resultados ejecutados y pendientes reales están en [PLAN_PRUEBAS.md](PLAN_PRUEBAS.md). La tabla siguiente es la plantilla original sin ejecución y se conserva como antecedente.
 
 | ID | Módulo | Precondición | Pasos | Resultado esperado | Resultado obtenido | Estado | Evidencia |
 |---|---|---|---|---|---|---|---|

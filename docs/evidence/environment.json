@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "os": "Windows",
+  "python": "3.14.2",
+  "postgresql": "17.12",
+  "django": "5.2.19",
+  "node": "24.16.0",
+  "npm": "11.13.0",
+  "database": "PostgreSQL native nuam_eva3; isolated test_nuam_eva3",
+  "baseline": "a66ccd5f3aaa0e41ce100cbd17bb4d9ce5237d63",
+  "tests": 52,
+  "tests_seconds": 34.822,
+  "http_smoke_steps": 13,
+  "browser_review": "browser-review-2026-12-05.md",
+  "limitations": [
+    "Independent peer installation, review and usability pending",
+    "No production deployment or RLS claimed",
+    "No upload or remote publication requested",
+    "10000-row import target of 5 seconds not met"
+  ],
+  "frontend_build_seconds": 2.91,
+  "migrations": 10,
+  "csv_max_rows": 10000,
+  "csv_max_mib": 8,
+  "connector": "psycopg binary (automatic selection verified)",
+  "performance_approved": false,
+  "shared_buffers": "128MB",
+  "fsync": "on",
+  "synchronous_commit": "on"
+}

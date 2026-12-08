@@ -12,7 +12,7 @@
 ### Richard López — Scrum Master y responsable técnico
 - Preparar y documentar el entorno de desarrollo.
 - Investigar y preparar la integración entre React y Django REST Framework.
-- Preparar la configuración técnica de PostgreSQL, sin afirmar que ya está implementada.
+- Mantener la configuración técnica de PostgreSQL implementada y documentar su instalación.
 - Elaborar y ejecutar el protocolo de pruebas cuando existan funcionalidades disponibles.
 - Documentar instalación, configuración, pruebas y resultados.
 
@@ -26,7 +26,7 @@
 
 ## Estado de implementación
 
-El backend Django y la base de datos PostgreSQL todavía están pendientes de implementación. La investigación y preparación de integración y configuración técnica son tareas planificadas, no funcionalidades ya implementadas.
+El 30 de noviembre se preparó una extensión integrada de Django/DRF/PostgreSQL y React, con migraciones, cálculo, permisos, CSV y auditoría. Richard amplió su trabajo técnico con autorización para completar la solución. El equipo debe revisar esta propuesta, repetir la instalación y actualizar Jira antes de marcar las historias listas. No se atribuyen a Fabián tareas de implementación que no haya realizado ni se afirma una revisión de pares inexistente. Véanse PLAN_PRUEBAS.md y RUBRICA_EVA3.md para evidencia y pendientes.
 
 ## Acuerdos Git
 - Una rama por funcionalidad/persona.

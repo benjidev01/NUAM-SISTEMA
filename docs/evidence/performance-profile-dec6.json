@@ -1,0 +1,19 @@
+{
+  "protocol": "RP-01",
+  "rows": 2000,
+  "requests": 100,
+  "workers": 10,
+  "acceptance": {
+    "import_seconds_max": 120,
+    "list_p95_seconds_max": 2,
+    "http_errors_max": 0
+  },
+  "preview_seconds": 3.382,
+  "import_seconds": 14.733,
+  "confirmed_records": 2000,
+  "list_median_seconds": 1.054,
+  "list_p95_seconds": 1.617,
+  "http_errors": 0,
+  "approved": true,
+  "scope": "Django test client + PostgreSQL; excludes network, browser, TLS and production deployment."
+}

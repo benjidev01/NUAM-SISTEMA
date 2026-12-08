@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+actor "Operador / administrador" as Editor
+actor Auditor
+rectangle "NUAM (sesión y corredora asignadas)" {
+ usecase "Mantener calificación" as Mantener
+ usecase "Validar datos y permisos" as Validar
+ usecase "Registrar auditoría" as Log
+ usecase "Calcular factores" as Calcular
+ usecase "Importar CSV" as CSV
+ usecase "Validar archivo y filas" as ValidarCSV
+ usecase "Rechazar archivo inválido" as Rechazar
+ usecase "Consultar calificaciones y auditoría" as Consultar
+}
+Editor -- Mantener
+Editor -- CSV
+Editor -- Consultar
+Auditor -- Consultar
+Mantener ..> Validar : <<include>>
+Mantener ..> Log : <<include>>
+Calcular ..> Mantener : <<extend>> [ingreso por montos]
+CSV ..> ValidarCSV : <<include>>
+Rechazar ..> CSV : <<extend>> [contiene errores]
+@enduml
