@@ -1,0 +1,129 @@
+{
+  "markets": [
+    "Acciones",
+    "CFI",
+    "Fondos mutuos"
+  ],
+  "factors": [
+    {
+      "column": 8,
+      "name": "Afectos a los Impuestos Global Complementario y/o Impuesto Adicional / Con crédito por IDPC generados a contar del 01.01.2017"
+    },
+    {
+      "column": 9,
+      "name": "Afectos a los Impuestos Global Complementario y/o Impuesto Adicional / Con crédito por IDPC acumulados hasta el 31.12.2016"
+    },
+    {
+      "column": 10,
+      "name": "Afectos a los Impuestos Global Complementario y/o Impuesto Adicional / Con derecho a crédito por pago de IDPC voluntario"
+    },
+    {
+      "column": 11,
+      "name": "Afectos a los Impuestos Global Complementario y/o Impuesto Adicional / Sin derecho a crédito"
+    },
+    {
+      "column": 12,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Con Tributación Cumplida / Rentas provenientes del registro RAP y Diferencia Inicial de sociedad acogida al ex Art. 14 TER A) LIR"
+    },
+    {
+      "column": 13,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Con Tributación Cumplida / Otras rentas percibidas Sin Prioridad en su orden de imputación"
+    },
+    {
+      "column": 14,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Con Tributación Cumplida / Exceso Distribuciones Desproporcionadas (N°9 Art.14 A)"
+    },
+    {
+      "column": 15,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Con Tributación Cumplida / Utilidades afectadas con impuesto sustitutivo al FUT (ISFUT) Ley N°20.780"
+    },
+    {
+      "column": 16,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Con Tributación Cumplida / Rentas generadas hasta el 31.12.1983 y/o utilidades afectadas con impuesto sustitutivo al FUT (ISFUT) LEY N°21.210"
+    },
+    {
+      "column": 17,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Exentas / Rentas Exentas de Impuesto Global Complementario (IGC) (Artículo 11, Ley 18.401), Afectas a Impuesto Adicional"
+    },
+    {
+      "column": 18,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Rentas Exentas / Rentas Exentas de Impuesto Global Complementario (IGC) y/o Impuesto Adicional (IA)"
+    },
+    {
+      "column": 19,
+      "name": "Rentas Exentas e Ingresos No Contitutivos de Renta (REX) / Ingresos No Constitutivos de Renta"
+    },
+    {
+      "column": 20,
+      "name": "Acumulados a Contar del 01.01.2017 / Asociados a Rentas Afectas / No Sujetos a Restitución generados Hasta el 31.12.2019 / Sin derecho a devolución"
+    },
+    {
+      "column": 21,
+      "name": "Acumulados a Contar del 01.01.2017 / No Sujetos a Restitución generados Hasta el 31.12.2019 / Con derecho a devolución"
+    },
+    {
+      "column": 22,
+      "name": "Acumulados a Contar del 01.01.2017 / No Sujetos a Restitución generados a contar del 01.01.2020 / Sin derecho a devolución"
+    },
+    {
+      "column": 23,
+      "name": "Acumulados a Contar del 01.01.2017 / No Sujetos a Restitución generados a contar del 01.01.2020 / Con derecho a devolución"
+    },
+    {
+      "column": 24,
+      "name": "Acumulados a Contar del 01.01.2017 / Sujetos a Restitución / Sin derecho a devolución"
+    },
+    {
+      "column": 25,
+      "name": "Acumulados a Contar del 01.01.2017 / Sujetos a Restitución / Con derecho a devolución"
+    },
+    {
+      "column": 26,
+      "name": "Acumulados a Contar del 01.01.2017 / Asociados a Rentas Exentas / Sujetos a Restitución / Sin derecho a devolución"
+    },
+    {
+      "column": 27,
+      "name": "Acumulados a Contar del 01.01.2017 / Asociados a Rentas Exentas / Sujetos a Restitución / Con derecho a devolución"
+    },
+    {
+      "column": 28,
+      "name": "Acumulados a Contar del 01.01.2017 / Crédito por IPE"
+    },
+    {
+      "column": 29,
+      "name": "Acumulados Hasta el 31.12.2016 / Asociados a Rentas Afectas / Sin derecho a devolución"
+    },
+    {
+      "column": 30,
+      "name": "Acumulados Hasta el 31.12.2016 / Asociados a Rentas Afectas / Con derecho a devolución"
+    },
+    {
+      "column": 31,
+      "name": "Acumulados Hasta el 31.12.2016 / Asociados a Rentas Exentas (artículo 11, Ley 18.401) / Sin derecho a devolución"
+    },
+    {
+      "column": 32,
+      "name": "Acumulados Hasta el 31.12.2016 / Asociados a Rentas Exentas (artículo 11, Ley 18.401) / Con derecho a devolución"
+    },
+    {
+      "column": 33,
+      "name": "Acumulados Hasta el 31.12.2016 / Crédito por IPE"
+    },
+    {
+      "column": 34,
+      "name": "Crédito por impuesto tasa adicional, Ex. Art. 21 LIR."
+    },
+    {
+      "column": 35,
+      "name": "Tasa Efectiva del credito del FUT (TEF)"
+    },
+    {
+      "column": 36,
+      "name": "TASA EFECTIVA DEL CRÉDITO DEL FUNT (TEX)"
+    },
+    {
+      "column": 37,
+      "name": "DEVOLUCION DE CAPITAL ART.17 N° 7 LIR."
+    }
+  ]
+}

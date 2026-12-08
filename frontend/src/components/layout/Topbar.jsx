@@ -1,4 +1,4 @@
-function Topbar({ page }) {
+function Topbar({ page, user }) {
   return (
     <header className="topbar">
       <div>
@@ -7,8 +7,8 @@ function Topbar({ page }) {
       </div>
       <div className="top-actions">
         <span className="status-dot" aria-hidden="true"></span>
-        <span>Entorno de demostración</span>
-        <span className="user-chip" role="img" aria-label="Usuario de demostración, iniciales BF">BF</span>
+        <span className="session-label">{user?.broker}</span>
+        <span className="user-chip" aria-label={`Usuario ${user?.username}`}>{user?.username?.slice(0, 2).toUpperCase()}</span>
       </div>
     </header>
   )

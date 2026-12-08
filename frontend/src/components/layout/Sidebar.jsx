@@ -5,7 +5,7 @@ const navigationItems = [
   { label: 'Auditoría', icon: '◷' },
 ]
 
-function Sidebar({ page, onNavigate }) {
+function Sidebar({ page, onNavigate, user, onLogout }) {
   return (
     <aside className="sidebar" aria-label="Barra lateral">
       <div className="brand">
@@ -29,11 +29,12 @@ function Sidebar({ page, onNavigate }) {
           </button>
         ))}
       </nav>
-      <div className="sidebar-bottom">
-        <div className="avatar" aria-hidden="true">BF</div>
-        <div>
-          <b>Benjamín Fuentes</b>
-          <small>Administrador · Demo</small>
+      <div className="sidebar-bottom account-mobile">
+        <div className="avatar" aria-hidden="true">{user?.username?.slice(0, 2).toUpperCase()}</div>
+        <div className="account">
+          <b>{user?.username}</b>
+          <small>{user?.broker} · {user?.role}</small>
+          <button onClick={onLogout}>Cerrar sesión</button>
         </div>
       </div>
     </aside>
