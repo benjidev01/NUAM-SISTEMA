@@ -1,0 +1,126 @@
+NUAM — INSTALAR Y MOSTRAR EL PROYECTO EN WINDOWS
+
+ESTA COPIA
+Usa el ZIP integrado de la entrega. No clones main suponiendo que tiene cambios
+que todavia no se han publicado. Extrae en una carpeta nueva y comprueba que
+backend, frontend, docs y README.md esten directamente dentro de ella.
+Ejemplo de carpeta: C:\Users\chard\Documents\NUAM-Demo
+
+1. PROGRAMAS
+Python 3.14 de 64 bits, Node.js 24 con npm y PostgreSQL 17 con pgAdmin.
+Fuentes oficiales: python.org/downloads/windows/ ; nodejs.org/en/download ;
+postgresql.org/download/windows/ . Si ya estan instalados no los reinstales.
+Comprueba en PowerShell: python --version ; node --version ; npm.cmd --version.
+Git sirve para revisar versiones, pero no es necesario para ejecutar este ZIP.
+
+2. PREPARAR PYTHON
+Abre PowerShell y entra a la carpeta backend de tu copia:
+cd "C:\Users\chard\Documents\NUAM-Demo\backend"
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.lock.txt
+.\.venv\Scripts\python.exe setup_local.py
+
+3. CONFIGURACION
+Abre backend\.env en Bloc de notas. Conserva DJANGO_SECRET_KEY generado.
+Define DB_NAME=nuam_eva3, DB_USER=nuam, DB_HOST=127.0.0.1 y DB_PORT segun
+tu PostgreSQL. Instalacion normal: 5432. La instalacion nativa ya preparada
+en el computador de Richard usa 55432. No cambies otra instalacion existente.
+Elige DB_PASSWORD y conserva DEBUG=True solo para la demostracion local.
+No muestres ni publiques este archivo. setup_local.py no sobrescribe uno existente.
+
+4. CREAR BASE Y USUARIO
+En pgAdmin entra como postgres (clave de tu instalacion). Abre Query Tool
+sobre postgres y ejecuta las instrucciones POR SEPARADO:
+CREATE ROLE nuam LOGIN CREATEDB PASSWORD 'TU_CLAVE_LOCAL';
+CREATE DATABASE nuam_eva3 OWNER nuam;
+TU_CLAVE_LOCAL debe ser exactamente la de DB_PASSWORD en .env.
+CREATEDB se usa para la base aislada de pruebas; no es configuracion productiva.
+Si ya existen usuario y base no los borres ni vuelvas a crearlos.
+
+5. CREAR TABLAS Y DATOS FICTICIOS
+En PowerShell, dentro de backend:
+.\.venv\Scripts\python.exe manage.py migrate
+$env:DEMO_PASSWORD='ELIGE_UNA_CLAVE_DE_AL_MENOS_12_CARACTERES'
+.\.venv\Scripts\python.exe manage.py seed_demo
+.\.venv\Scripts\python.exe manage.py check
+
+Elige tu propia clave para DEMO_PASSWORD. Cuentas: alfa_operador, alfa_admin,
+alfa_auditor, beta_operador, beta_admin y beta_auditor.
+Repetir seed_demo no cambia claves de cuentas existentes.
+
+6. INICIAR DJANGO
+Dentro de backend:
+.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8000
+Deja esa ventana abierta. Si el puerto esta ocupado, usa el servidor que ya
+esta funcionando o cierralo de manera normal; no abras copias repetidas.
+
+7. PREPARAR E INICIAR REACT
+En OTRA ventana PowerShell:
+cd "C:\Users\chard\Documents\NUAM-Demo\frontend"
+npm.cmd ci
+npm.cmd run dev
+Deja tambien esta ventana abierta. Abre http://127.0.0.1:5173/.
+Usa siempre 127.0.0.1, no mezcles esa direccion con localhost.
+
+8. DEMOSTRAR EL INGRESO
+Entra como alfa_operador con la clave que elegiste.
+Selecciona mercado CFI y ejercicio 2025. Nueva calificacion debe precargarlos.
+Instrumento: CFI-DEMO-PROFE. Secuencia: 10501.
+Fecha: usa el boton Elegir fecha en calendario; elige un dia valido.
+Descripcion: Reparto ficticio. ISFUT: marcado. Factor actualizacion: 1.12345678.
+Dividendo e historico pueden permanecer en cero para este caso ficticio.
+Continua a Montos. Usa 8=192770580, 9=64161878, 11=111812860; demas=0.
+Calcula. Esperado: F8=0.52277431, F9=0.17400052, F11=0.30322517.
+Puedes ajustar F8 a 0.5. Guarda, recarga y vuelve a editar: deben permanecer
+los datos del evento y el monto 8 original aunque hayas ajustado el factor.
+
+9. DEMOSTRAR REGLAS Y SEGURIDAD
+Crear de nuevo la misma llave debe rechazarse. Divisor cero y suma>1 tambien.
+Auditoria debe mostrar usuario, fecha, antes y despues.
+Cerrar sesion y entrar como beta_admin: no debe ver el ajuste privado de Alfa.
+Alfa_auditor consulta pero no puede crear, modificar, eliminar ni importar.
+Crear ajuste del dato oficial y borrarlo debe conservar el original de Bolsa.
+
+10. DEMOSTRAR CSV
+Usa docs\fixtures\carga_valida.csv para una carga sin errores.
+La vista previa muestra montos y 30 factores; confirma y revisa en mantenedor.
+Repite el archivo: debe actualizar, no duplicar.
+El archivo docente carga_masiva_prueba_nuam.csv contiene tambien errores:
+su nombre NO garantiza que todas las filas sean validas. Debe informar filas
+y bloquear Confirmar. Usa Filas siguientes para revisar toda la vista previa.
+Se aceptan formato del grupo y formato docente; ver docs\FORMATO_CSV.md.
+
+11. MOSTRAR POSTGRESQL
+En pgAdmin: nuam_eva3 > Schemas > public > Tables.
+Abre View/Edit Data de core_qualification, core_factordetail y core_auditevent.
+Consulta de solo lectura:
+SELECT id, year, sequence, description, isfut, update_factor FROM core_qualification;
+No edites los archivos fisicos de PostgreSQL.
+
+12. EJECUTAR PRUEBAS
+Desde backend, con PostgreSQL encendido:
+.\.venv\Scripts\python.exe manage.py test core --verbosity 2 --noinput
+.\.venv\Scripts\python.exe benchmark.py
+Ejecuta uno despues del otro. Usan test_<DB_NAME>, no la base de demostracion.
+Desde frontend: npm.cmd run build
+Guarda la salida y registra la version. Solo declara aprobado si termino OK.
+Los resultados anteriores no reemplazan los de tu instalacion.
+
+13. MOSTRAR EL CODIGO
+frontend\src: pantallas, calendario, catalogo del HDU y conexion API.
+backend\core: modelos, reglas, acceso, CSV y pruebas.
+backend\core\migrations: diez migraciones.
+docs: modelo, seguridad, pruebas, diagramas y evidencias.
+No muestres .env ni claves. La base local conserva datos ficticios.
+
+14. ABRIR OTRO DIA
+Enciende PostgreSQL y repite pasos 6 y 7 (sin npm ci si no cambio el lock).
+INICIAR_NUAM.cmd abre las dos terminales una vez instaladas las dependencias.
+Para detener Django/React usa Ctrl+C en sus respectivas ventanas.
+
+ALCANCE
+El despliegue comprobado es local, no nube. La guia no acredita cumplimiento
+total de la rubrica ni reemplaza revision del equipo, instalacion por un
+companero y defensa individual. Registrar observaciones reales y repruebas.
+
+VALIDADOR: después de instalar y migrar, ejecutar VALIDAR_NUAM.cmd desde la raíz. Resultado en validacion. Para 10.000 filas: python benchmark.py --rows 10000 desde backend.
